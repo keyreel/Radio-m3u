@@ -8,9 +8,11 @@ https://live.xo.fm/xofm128
 https://live.xo.fm/riverside-aac128
 #EXTINF:0 tvg-logo="https://raw.githubusercontent.com/keyreel/Radio-m3u/master/logo-radio7.png", Radio 7
 http://emgregion.hostingradio.ru:8064/moscow.radio7.mp3
-#EXTINF:0 tvg-logo="https://www.jingles.ru/images/l-it_logo.png", L-IT Radio
-https://itradio.ru/stream/lite
 #EXTINF:0 tvg-logo="https://raw.githubusercontent.com/keyreel/Radio-m3u/master/logo_spokoynoe_radio.png", Спокойное Радио
 https://listen1.myradio24.com/6262
 #EXTINF:0 tvg-logo="https://raw.githubusercontent.com/keyreel/Radio-m3u/master/logo-chiplduk.jpg", Чипль Дук
 http://radio.4duk.ru/4duk128.mp3
+#EXTINF:0 tvg-logo="https://www.jingles.ru/images/l-it_logo.png", IT Lite
+https://itradio.ru/stream/lite
+#EXTINF:0 tvg-logo="https://www.jingles.ru/images/l-it_logo.png", IT Dance
+https://itradio.ru/stream/lite
