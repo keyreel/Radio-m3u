@@ -16,3 +16,5 @@ http://radio.4duk.ru/4duk128.mp3
 https://itradio.ru/stream/lite
 #EXTINF:0 tvg-logo="https://www.jingles.ru/images/l-it_logo.png", IT Dance
 https://itradio.ru/stream/dance
+#EXTINF:0, Classic Vinyl HD
+https://icecast.walmradio.com:8443/classic
