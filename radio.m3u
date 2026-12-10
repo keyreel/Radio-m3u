@@ -18,3 +18,7 @@ https://itradio.ru/stream/lite
 https://itradio.ru/stream/dance
 #EXTINF:0, Classic Vinyl HD
 https://icecast.walmradio.com:8443/classic
+#EXTINF:0, Heart 80s
+https://media-ssl.musicradio.com/Heart80sMP3
+#EXTINF:0, Heart 90s
+https://media-ssl.musicradio.com/Heart90sMP3
